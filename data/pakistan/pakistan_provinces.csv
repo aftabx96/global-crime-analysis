@@ -1,0 +1,649 @@
+Year,Province,Crime Type,Cases,Population
+2017,Azad Kashmir,Burglary,216,
+2017,Azad Kashmir,Cattle theft,34,
+2017,Azad Kashmir,Dacoity,2,
+2017,Azad Kashmir,Kidnapping,279,
+2017,Azad Kashmir,Murder,75,
+2017,Azad Kashmir,Murder attempt,179,
+2017,Azad Kashmir,Other,6194,
+2017,Azad Kashmir,Robbery,34,
+2017,Azad Kashmir,Theft,72,
+2017,Balochistan,Burglary,135,14894402
+2017,Balochistan,Cattle theft,39,14894402
+2017,Balochistan,Dacoity,38,14894402
+2017,Balochistan,Kidnapping,248,14894402
+2017,Balochistan,Murder,325,14894402
+2017,Balochistan,Murder attempt,333,14894402
+2017,Balochistan,Other,7917,14894402
+2017,Balochistan,Robbery,185,14894402
+2017,Balochistan,Theft,272,14894402
+2017,Gilgit-Baltistan,Burglary,63,
+2017,Gilgit-Baltistan,Cattle theft,17,
+2017,Gilgit-Baltistan,Dacoity,4,
+2017,Gilgit-Baltistan,Kidnapping,48,
+2017,Gilgit-Baltistan,Murder,61,
+2017,Gilgit-Baltistan,Murder attempt,94,
+2017,Gilgit-Baltistan,Other,1370,
+2017,Gilgit-Baltistan,Robbery,15,
+2017,Gilgit-Baltistan,Theft,64,
+2017,Islamabad,Burglary,253,2363863
+2017,Islamabad,Cattle theft,22,2363863
+2017,Islamabad,Dacoity,16,2363863
+2017,Islamabad,Kidnapping,99,2363863
+2017,Islamabad,Murder,84,2363863
+2017,Islamabad,Murder attempt,163,2363863
+2017,Islamabad,Other,5798,2363863
+2017,Islamabad,Robbery,195,2363863
+2017,Islamabad,Theft,506,2363863
+2017,KP,Burglary,798,40856097
+2017,KP,Cattle theft,126,40856097
+2017,KP,Dacoity,45,40856097
+2017,KP,Kidnapping,1197,40856097
+2017,KP,Murder,2361,40856097
+2017,KP,Murder attempt,2641,40856097
+2017,KP,Other,172504,40856097
+2017,KP,Robbery,276,40856097
+2017,KP,Theft,882,40856097
+2017,Punjab,Burglary,11023,127688922
+2017,Punjab,Cattle theft,4721,127688922
+2017,Punjab,Dacoity,602,127688922
+2017,Punjab,Kidnapping,13558,127688922
+2017,Punjab,Murder,3914,127688922
+2017,Punjab,Murder attempt,4440,127688922
+2017,Punjab,Other,325149,127688922
+2017,Punjab,Robbery,9385,127688922
+2017,Punjab,Theft,33053,127688922
+2017,Railways police,Burglary,1,
+2017,Railways police,Cattle theft,0,
+2017,Railways police,Dacoity,1,
+2017,Railways police,Kidnapping,7,
+2017,Railways police,Murder,6,
+2017,Railways police,Murder attempt,5,
+2017,Railways police,Other,1270,
+2017,Railways police,Robbery,4,
+2017,Railways police,Theft,234,
+2017,Sindh,Burglary,1344,55696147
+2017,Sindh,Cattle theft,383,55696147
+2017,Sindh,Dacoity,572,55696147
+2017,Sindh,Kidnapping,2927,55696147
+2017,Sindh,Murder,1409,55696147
+2017,Sindh,Murder attempt,1644,55696147
+2017,Sindh,Other,57409,55696147
+2017,Sindh,Robbery,2364,55696147
+2017,Sindh,Theft,2221,55696147
+2018,Azad Kashmir,Burglary,197,
+2018,Azad Kashmir,Cattle theft,34,
+2018,Azad Kashmir,Dacoity,4,
+2018,Azad Kashmir,Kidnapping,291,
+2018,Azad Kashmir,Murder,63,
+2018,Azad Kashmir,Murder attempt,147,
+2018,Azad Kashmir,Other,6885,
+2018,Azad Kashmir,Robbery,39,
+2018,Azad Kashmir,Theft,91,
+2018,Balochistan,Burglary,158,14894402
+2018,Balochistan,Cattle theft,58,14894402
+2018,Balochistan,Dacoity,28,14894402
+2018,Balochistan,Kidnapping,269,14894402
+2018,Balochistan,Murder,352,14894402
+2018,Balochistan,Murder attempt,348,14894402
+2018,Balochistan,Other,7109,14894402
+2018,Balochistan,Robbery,151,14894402
+2018,Balochistan,Theft,290,14894402
+2018,Gilgit-Baltistan,Burglary,110,
+2018,Gilgit-Baltistan,Cattle theft,33,
+2018,Gilgit-Baltistan,Dacoity,2,
+2018,Gilgit-Baltistan,Kidnapping,38,
+2018,Gilgit-Baltistan,Murder,76,
+2018,Gilgit-Baltistan,Murder attempt,89,
+2018,Gilgit-Baltistan,Other,1437,
+2018,Gilgit-Baltistan,Robbery,12,
+2018,Gilgit-Baltistan,Theft,66,
+2018,Islamabad,Burglary,373,2363863
+2018,Islamabad,Cattle theft,32,2363863
+2018,Islamabad,Dacoity,39,2363863
+2018,Islamabad,Kidnapping,123,2363863
+2018,Islamabad,Murder,103,2363863
+2018,Islamabad,Murder attempt,171,2363863
+2018,Islamabad,Other,7699,2363863
+2018,Islamabad,Robbery,351,2363863
+2018,Islamabad,Theft,574,2363863
+2018,KP,Burglary,823,40856097
+2018,KP,Cattle theft,155,40856097
+2018,KP,Dacoity,39,40856097
+2018,KP,Kidnapping,1188,40856097
+2018,KP,Murder,2320,40856097
+2018,KP,Murder attempt,2628,40856097
+2018,KP,Other,171230,40856097
+2018,KP,Robbery,271,40856097
+2018,KP,Theft,889,40856097
+2018,Punjab,Burglary,11425,127688922
+2018,Punjab,Cattle theft,5569,127688922
+2018,Punjab,Dacoity,793,127688922
+2018,Punjab,Kidnapping,14981,127688922
+2018,Punjab,Murder,4017,127688922
+2018,Punjab,Murder attempt,5093,127688922
+2018,Punjab,Other,323456,127688922
+2018,Punjab,Robbery,11128,127688922
+2018,Punjab,Theft,34572,127688922
+2018,Railways police,Burglary,0,
+2018,Railways police,Cattle theft,0,
+2018,Railways police,Dacoity,0,
+2018,Railways police,Kidnapping,3,
+2018,Railways police,Murder,2,
+2018,Railways police,Murder attempt,1,
+2018,Railways police,Other,1420,
+2018,Railways police,Robbery,3,
+2018,Railways police,Theft,300,
+2018,Sindh,Burglary,1560,55696147
+2018,Sindh,Cattle theft,352,55696147
+2018,Sindh,Dacoity,509,55696147
+2018,Sindh,Kidnapping,3167,55696147
+2018,Sindh,Murder,1308,55696147
+2018,Sindh,Murder attempt,1590,55696147
+2018,Sindh,Other,69252,55696147
+2018,Sindh,Robbery,2959,55696147
+2018,Sindh,Theft,2636,55696147
+2019,Azad Kashmir,Burglary,254,
+2019,Azad Kashmir,Cattle theft,35,
+2019,Azad Kashmir,Dacoity,3,
+2019,Azad Kashmir,Kidnapping,265,
+2019,Azad Kashmir,Murder,72,
+2019,Azad Kashmir,Murder attempt,180,
+2019,Azad Kashmir,Other,6749,
+2019,Azad Kashmir,Robbery,38,
+2019,Azad Kashmir,Theft,86,
+2019,Balochistan,Burglary,219,14894402
+2019,Balochistan,Cattle theft,47,14894402
+2019,Balochistan,Dacoity,27,14894402
+2019,Balochistan,Kidnapping,333,14894402
+2019,Balochistan,Murder,340,14894402
+2019,Balochistan,Murder attempt,343,14894402
+2019,Balochistan,Other,7649,14894402
+2019,Balochistan,Robbery,151,14894402
+2019,Balochistan,Theft,353,14894402
+2019,Gilgit-Baltistan,Burglary,139,
+2019,Gilgit-Baltistan,Cattle theft,24,
+2019,Gilgit-Baltistan,Dacoity,2,
+2019,Gilgit-Baltistan,Kidnapping,54,
+2019,Gilgit-Baltistan,Murder,67,
+2019,Gilgit-Baltistan,Murder attempt,94,
+2019,Gilgit-Baltistan,Other,1508,
+2019,Gilgit-Baltistan,Robbery,12,
+2019,Gilgit-Baltistan,Theft,83,
+2019,Islamabad,Burglary,297,2363863
+2019,Islamabad,Cattle theft,55,2363863
+2019,Islamabad,Dacoity,20,2363863
+2019,Islamabad,Kidnapping,176,2363863
+2019,Islamabad,Murder,89,2363863
+2019,Islamabad,Murder attempt,203,2363863
+2019,Islamabad,Other,7949,2363863
+2019,Islamabad,Robbery,356,2363863
+2019,Islamabad,Theft,603,2363863
+2019,KP,Burglary,763,40856097
+2019,KP,Cattle theft,156,40856097
+2019,KP,Dacoity,40,40856097
+2019,KP,Kidnapping,1126,40856097
+2019,KP,Murder,2334,40856097
+2019,KP,Murder attempt,2543,40856097
+2019,KP,Other,169888,40856097
+2019,KP,Robbery,353,40856097
+2019,KP,Theft,906,40856097
+2019,Punjab,Burglary,12680,127688922
+2019,Punjab,Cattle theft,7060,127688922
+2019,Punjab,Dacoity,786,127688922
+2019,Punjab,Kidnapping,15188,127688922
+2019,Punjab,Murder,3931,127688922
+2019,Punjab,Murder attempt,5446,127688922
+2019,Punjab,Other,380596,127688922
+2019,Punjab,Robbery,14236,127688922
+2019,Punjab,Theft,50390,127688922
+2019,Railways police,Burglary,0,
+2019,Railways police,Cattle theft,1,
+2019,Railways police,Dacoity,2,
+2019,Railways police,Kidnapping,3,
+2019,Railways police,Murder,8,
+2019,Railways police,Murder attempt,5,
+2019,Railways police,Other,1505,
+2019,Railways police,Robbery,8,
+2019,Railways police,Theft,348,
+2019,Sindh,Burglary,1772,55696147
+2019,Sindh,Cattle theft,415,55696147
+2019,Sindh,Dacoity,502,55696147
+2019,Sindh,Kidnapping,3111,55696147
+2019,Sindh,Murder,1312,55696147
+2019,Sindh,Murder attempt,1624,55696147
+2019,Sindh,Other,72274,55696147
+2019,Sindh,Robbery,3085,55696147
+2019,Sindh,Theft,3067,55696147
+2020,Azad Kashmir,Burglary,223,
+2020,Azad Kashmir,Cattle theft,28,
+2020,Azad Kashmir,Dacoity,1,
+2020,Azad Kashmir,Kidnapping,245,
+2020,Azad Kashmir,Murder,69,
+2020,Azad Kashmir,Murder attempt,189,
+2020,Azad Kashmir,Other,10832,
+2020,Azad Kashmir,Robbery,50,
+2020,Azad Kashmir,Theft,337,
+2020,Balochistan,Burglary,258,14894402
+2020,Balochistan,Cattle theft,54,14894402
+2020,Balochistan,Dacoity,43,14894402
+2020,Balochistan,Kidnapping,346,14894402
+2020,Balochistan,Murder,369,14894402
+2020,Balochistan,Murder attempt,375,14894402
+2020,Balochistan,Other,7507,14894402
+2020,Balochistan,Robbery,173,14894402
+2020,Balochistan,Theft,1379,14894402
+2020,Gilgit-Baltistan,Burglary,113,
+2020,Gilgit-Baltistan,Cattle theft,34,
+2020,Gilgit-Baltistan,Dacoity,5,
+2020,Gilgit-Baltistan,Kidnapping,38,
+2020,Gilgit-Baltistan,Murder,71,
+2020,Gilgit-Baltistan,Murder attempt,86,
+2020,Gilgit-Baltistan,Other,1066,
+2020,Gilgit-Baltistan,Robbery,23,
+2020,Gilgit-Baltistan,Theft,162,
+2020,Islamabad,Burglary,213,2363863
+2020,Islamabad,Cattle theft,37,2363863
+2020,Islamabad,Dacoity,12,2363863
+2020,Islamabad,Kidnapping,175,2363863
+2020,Islamabad,Murder,118,2363863
+2020,Islamabad,Murder attempt,218,2363863
+2020,Islamabad,Other,7986,2363863
+2020,Islamabad,Robbery,319,2363863
+2020,Islamabad,Theft,1461,2363863
+2020,KP,Burglary,727,40856097
+2020,KP,Cattle theft,141,40856097
+2020,KP,Dacoity,34,40856097
+2020,KP,Kidnapping,952,40856097
+2020,KP,Murder,2384,40856097
+2020,KP,Murder attempt,2910,40856097
+2020,KP,Other,184691,40856097
+2020,KP,Robbery,264,40856097
+2020,KP,Theft,1813,40856097
+2020,Punjab,Burglary,12817,127688922
+2020,Punjab,Cattle theft,7933,127688922
+2020,Punjab,Dacoity,652,127688922
+2020,Punjab,Kidnapping,14593,127688922
+2020,Punjab,Murder,4127,127688922
+2020,Punjab,Murder attempt,6195,127688922
+2020,Punjab,Other,401465,127688922
+2020,Punjab,Robbery,14489,127688922
+2020,Punjab,Theft,82581,127688922
+2020,Railways police,Burglary,1,
+2020,Railways police,Cattle theft,2,
+2020,Railways police,Dacoity,0,
+2020,Railways police,Kidnapping,1,
+2020,Railways police,Murder,2,
+2020,Railways police,Murder attempt,4,
+2020,Railways police,Other,2128,
+2020,Railways police,Robbery,2,
+2020,Railways police,Theft,357,
+2020,Sindh,Burglary,2122,55696147
+2020,Sindh,Cattle theft,420,55696147
+2020,Sindh,Dacoity,573,55696147
+2020,Sindh,Kidnapping,3308,55696147
+2020,Sindh,Murder,1350,55696147
+2020,Sindh,Murder attempt,1820,55696147
+2020,Sindh,Other,70103,55696147
+2020,Sindh,Robbery,4584,55696147
+2020,Sindh,Theft,16270,55696147
+2021,Azad Kashmir,Burglary,232,
+2021,Azad Kashmir,Cattle theft,51,
+2021,Azad Kashmir,Dacoity,4,
+2021,Azad Kashmir,Kidnapping,272,
+2021,Azad Kashmir,Murder,73,
+2021,Azad Kashmir,Murder attempt,207,
+2021,Azad Kashmir,Other,7658,
+2021,Azad Kashmir,Robbery,51,
+2021,Azad Kashmir,Theft,423,
+2021,Balochistan,Burglary,250,14894402
+2021,Balochistan,Cattle theft,52,14894402
+2021,Balochistan,Dacoity,53,14894402
+2021,Balochistan,Kidnapping,361,14894402
+2021,Balochistan,Murder,378,14894402
+2021,Balochistan,Murder attempt,371,14894402
+2021,Balochistan,Other,7843,14894402
+2021,Balochistan,Robbery,244,14894402
+2021,Balochistan,Theft,1647,14894402
+2021,Gilgit-Baltistan,Burglary,130,
+2021,Gilgit-Baltistan,Cattle theft,38,
+2021,Gilgit-Baltistan,Dacoity,0,
+2021,Gilgit-Baltistan,Kidnapping,48,
+2021,Gilgit-Baltistan,Murder,66,
+2021,Gilgit-Baltistan,Murder attempt,105,
+2021,Gilgit-Baltistan,Other,1292,
+2021,Gilgit-Baltistan,Robbery,11,
+2021,Gilgit-Baltistan,Theft,241,
+2021,Islamabad,Burglary,579,2363863
+2021,Islamabad,Cattle theft,91,2363863
+2021,Islamabad,Dacoity,46,2363863
+2021,Islamabad,Kidnapping,268,2363863
+2021,Islamabad,Murder,134,2363863
+2021,Islamabad,Murder attempt,200,2363863
+2021,Islamabad,Other,8878,2363863
+2021,Islamabad,Robbery,2114,2363863
+2021,Islamabad,Theft,6263,2363863
+2021,KP,Burglary,996,40856097
+2021,KP,Cattle theft,227,40856097
+2021,KP,Dacoity,51,40856097
+2021,KP,Kidnapping,747,40856097
+2021,KP,Murder,2682,40856097
+2021,KP,Murder attempt,3352,40856097
+2021,KP,Other,196850,40856097
+2021,KP,Robbery,342,40856097
+2021,KP,Theft,2591,40856097
+2021,Punjab,Burglary,14710,127688922
+2021,Punjab,Cattle theft,10002,127688922
+2021,Punjab,Dacoity,514,127688922
+2021,Punjab,Kidnapping,20581,127688922
+2021,Punjab,Murder,4214,127688922
+2021,Punjab,Murder attempt,6932,127688922
+2021,Punjab,Other,467568,127688922
+2021,Punjab,Robbery,19751,127688922
+2021,Punjab,Theft,129055,127688922
+2021,Railways police,Burglary,1,
+2021,Railways police,Cattle theft,4,
+2021,Railways police,Dacoity,1,
+2021,Railways police,Kidnapping,1,
+2021,Railways police,Murder,17,
+2021,Railways police,Murder attempt,7,
+2021,Railways police,Other,2894,
+2021,Railways police,Robbery,0,
+2021,Railways police,Theft,419,
+2021,Sindh,Burglary,2709,55696147
+2021,Sindh,Cattle theft,656,55696147
+2021,Sindh,Dacoity,673,55696147
+2021,Sindh,Kidnapping,4151,55696147
+2021,Sindh,Murder,1643,55696147
+2021,Sindh,Murder attempt,2295,55696147
+2021,Sindh,Other,73288,55696147
+2021,Sindh,Robbery,5846,55696147
+2021,Sindh,Theft,35868,55696147
+2022,Azad Kashmir,Burglary,282,
+2022,Azad Kashmir,Cattle theft,84,
+2022,Azad Kashmir,Dacoity,11,
+2022,Azad Kashmir,Kidnapping,323,
+2022,Azad Kashmir,Murder,79,
+2022,Azad Kashmir,Murder attempt,177,
+2022,Azad Kashmir,Other,7323,
+2022,Azad Kashmir,Robbery,64,
+2022,Azad Kashmir,Theft,535,
+2022,Balochistan,Burglary,492,14894402
+2022,Balochistan,Cattle theft,131,14894402
+2022,Balochistan,Dacoity,106,14894402
+2022,Balochistan,Kidnapping,524,14894402
+2022,Balochistan,Murder,643,14894402
+2022,Balochistan,Murder attempt,630,14894402
+2022,Balochistan,Other,13259,14894402
+2022,Balochistan,Robbery,413,14894402
+2022,Balochistan,Theft,3245,14894402
+2022,Gilgit-Baltistan,Burglary,141,
+2022,Gilgit-Baltistan,Cattle theft,34,
+2022,Gilgit-Baltistan,Dacoity,8,
+2022,Gilgit-Baltistan,Kidnapping,44,
+2022,Gilgit-Baltistan,Murder,62,
+2022,Gilgit-Baltistan,Murder attempt,121,
+2022,Gilgit-Baltistan,Other,1468,
+2022,Gilgit-Baltistan,Robbery,15,
+2022,Gilgit-Baltistan,Theft,310,
+2022,Islamabad,Burglary,1110,2363863
+2022,Islamabad,Cattle theft,336,2363863
+2022,Islamabad,Dacoity,49,2363863
+2022,Islamabad,Kidnapping,242,2363863
+2022,Islamabad,Murder,159,2363863
+2022,Islamabad,Murder attempt,305,2363863
+2022,Islamabad,Other,11306,2363863
+2022,Islamabad,Robbery,2150,2363863
+2022,Islamabad,Theft,5833,2363863
+2022,KP,Burglary,1493,40856097
+2022,KP,Cattle theft,239,40856097
+2022,KP,Dacoity,82,40856097
+2022,KP,Kidnapping,776,40856097
+2022,KP,Murder,2955,40856097
+2022,KP,Murder attempt,3670,40856097
+2022,KP,Other,171820,40856097
+2022,KP,Robbery,749,40856097
+2022,KP,Theft,3582,40856097
+2022,Punjab,Burglary,16769,127688922
+2022,Punjab,Cattle theft,11802,127688922
+2022,Punjab,Dacoity,529,127688922
+2022,Punjab,Kidnapping,21961,127688922
+2022,Punjab,Murder,4456,127688922
+2022,Punjab,Murder attempt,8012,127688922
+2022,Punjab,Other,456409,127688922
+2022,Punjab,Robbery,31553,127688922
+2022,Punjab,Theft,208325,127688922
+2022,Railways police,Burglary,0,
+2022,Railways police,Cattle theft,0,
+2022,Railways police,Dacoity,1,
+2022,Railways police,Kidnapping,0,
+2022,Railways police,Murder,19,
+2022,Railways police,Murder attempt,3,
+2022,Railways police,Other,2423,
+2022,Railways police,Robbery,5,
+2022,Railways police,Theft,671,
+2022,Sindh,Burglary,3065,55696147
+2022,Sindh,Cattle theft,505,55696147
+2022,Sindh,Dacoity,631,55696147
+2022,Sindh,Kidnapping,4168,55696147
+2022,Sindh,Murder,1705,55696147
+2022,Sindh,Murder attempt,2107,55696147
+2022,Sindh,Other,70006,55696147
+2022,Sindh,Robbery,6071,55696147
+2022,Sindh,Theft,31241,55696147
+2023,Azad Kashmir,Burglary,372,
+2023,Azad Kashmir,Cattle theft,70,
+2023,Azad Kashmir,Dacoity,4,
+2023,Azad Kashmir,Kidnapping,338,
+2023,Azad Kashmir,Murder,77,
+2023,Azad Kashmir,Murder attempt,180,
+2023,Azad Kashmir,Other,8203,
+2023,Azad Kashmir,Robbery,90,
+2023,Azad Kashmir,Theft,608,
+2023,Balochistan,Burglary,270,14894402
+2023,Balochistan,Cattle theft,92,14894402
+2023,Balochistan,Dacoity,78,14894402
+2023,Balochistan,Kidnapping,373,14894402
+2023,Balochistan,Murder,455,14894402
+2023,Balochistan,Murder attempt,454,14894402
+2023,Balochistan,Other,9011,14894402
+2023,Balochistan,Robbery,270,14894402
+2023,Balochistan,Theft,2304,14894402
+2023,Gilgit-Baltistan,Burglary,173,
+2023,Gilgit-Baltistan,Cattle theft,71,
+2023,Gilgit-Baltistan,Dacoity,3,
+2023,Gilgit-Baltistan,Kidnapping,37,
+2023,Gilgit-Baltistan,Murder,65,
+2023,Gilgit-Baltistan,Murder attempt,127,
+2023,Gilgit-Baltistan,Other,1449,
+2023,Gilgit-Baltistan,Robbery,20,
+2023,Gilgit-Baltistan,Theft,402,
+2023,Islamabad,Burglary,935,2363863
+2023,Islamabad,Cattle theft,58,2363863
+2023,Islamabad,Dacoity,11,2363863
+2023,Islamabad,Kidnapping,223,2363863
+2023,Islamabad,Murder,172,2363863
+2023,Islamabad,Murder attempt,293,2363863
+2023,Islamabad,Other,14507,2363863
+2023,Islamabad,Robbery,2520,2363863
+2023,Islamabad,Theft,6429,2363863
+2023,KP,Burglary,1575,40856097
+2023,KP,Cattle theft,198,40856097
+2023,KP,Dacoity,89,40856097
+2023,KP,Kidnapping,195,40856097
+2023,KP,Murder,3392,40856097
+2023,KP,Murder attempt,3983,40856097
+2023,KP,Other,190468,40856097
+2023,KP,Robbery,971,40856097
+2023,KP,Theft,3363,40856097
+2023,Punjab,Burglary,33413,127688922
+2023,Punjab,Cattle theft,21933,127688922
+2023,Punjab,Dacoity,747,127688922
+2023,Punjab,Kidnapping,25265,127688922
+2023,Punjab,Murder,4797,127688922
+2023,Punjab,Murder attempt,8852,127688922
+2023,Punjab,Other,565662,127688922
+2023,Punjab,Robbery,69902,127688922
+2023,Punjab,Theft,364743,127688922
+2023,Railways police,Burglary,0,
+2023,Railways police,Cattle theft,1,
+2023,Railways police,Dacoity,5,
+2023,Railways police,Kidnapping,2,
+2023,Railways police,Murder,29,
+2023,Railways police,Murder attempt,9,
+2023,Railways police,Other,2654,
+2023,Railways police,Robbery,7,
+2023,Railways police,Theft,956,
+2023,Sindh,Burglary,3055,55696147
+2023,Sindh,Cattle theft,467,55696147
+2023,Sindh,Dacoity,716,55696147
+2023,Sindh,Kidnapping,4102,55696147
+2023,Sindh,Murder,1884,55696147
+2023,Sindh,Murder attempt,2677,55696147
+2023,Sindh,Other,71176,55696147
+2023,Sindh,Robbery,5132,55696147
+2023,Sindh,Theft,24041,55696147
+2024,Azad Kashmir,Burglary,377,
+2024,Azad Kashmir,Cattle theft,77,
+2024,Azad Kashmir,Dacoity,2,
+2024,Azad Kashmir,Kidnapping,370,
+2024,Azad Kashmir,Murder,75,
+2024,Azad Kashmir,Murder attempt,190,
+2024,Azad Kashmir,Other,8043,
+2024,Azad Kashmir,Robbery,94,
+2024,Azad Kashmir,Theft,643,
+2024,Balochistan,Burglary,324,14894402
+2024,Balochistan,Cattle theft,68,14894402
+2024,Balochistan,Dacoity,114,14894402
+2024,Balochistan,Kidnapping,406,14894402
+2024,Balochistan,Murder,528,14894402
+2024,Balochistan,Murder attempt,521,14894402
+2024,Balochistan,Other,8913,14894402
+2024,Balochistan,Robbery,326,14894402
+2024,Balochistan,Theft,2553,14894402
+2024,Gilgit-Baltistan,Burglary,308,
+2024,Gilgit-Baltistan,Cattle theft,71,
+2024,Gilgit-Baltistan,Dacoity,6,
+2024,Gilgit-Baltistan,Kidnapping,108,
+2024,Gilgit-Baltistan,Murder,122,
+2024,Gilgit-Baltistan,Murder attempt,224,
+2024,Gilgit-Baltistan,Other,2321,
+2024,Gilgit-Baltistan,Robbery,42,
+2024,Gilgit-Baltistan,Theft,714,
+2024,Islamabad,Burglary,810,2363863
+2024,Islamabad,Cattle theft,62,2363863
+2024,Islamabad,Dacoity,46,2363863
+2024,Islamabad,Kidnapping,238,2363863
+2024,Islamabad,Murder,155,2363863
+2024,Islamabad,Murder attempt,240,2363863
+2024,Islamabad,Other,14634,2363863
+2024,Islamabad,Robbery,2169,2363863
+2024,Islamabad,Theft,6219,2363863
+2024,KP,Burglary,1306,40856097
+2024,KP,Cattle theft,212,40856097
+2024,KP,Dacoity,65,40856097
+2024,KP,Kidnapping,533,40856097
+2024,KP,Murder,3444,40856097
+2024,KP,Murder attempt,4050,40856097
+2024,KP,Other,203219,40856097
+2024,KP,Robbery,799,40856097
+2024,KP,Theft,3244,40856097
+2024,Punjab,Burglary,34137,127688922
+2024,Punjab,Cattle theft,22996,127688922
+2024,Punjab,Dacoity,548,127688922
+2024,Punjab,Kidnapping,28702,127688922
+2024,Punjab,Murder,4908,127688922
+2024,Punjab,Murder attempt,9199,127688922
+2024,Punjab,Other,601149,127688922
+2024,Punjab,Robbery,65043,127688922
+2024,Punjab,Theft,353609,127688922
+2024,Railways police,Burglary,0,
+2024,Railways police,Cattle theft,0,
+2024,Railways police,Dacoity,3,
+2024,Railways police,Kidnapping,0,
+2024,Railways police,Murder,16,
+2024,Railways police,Murder attempt,1,
+2024,Railways police,Other,2941,
+2024,Railways police,Robbery,4,
+2024,Railways police,Theft,828,
+2024,Sindh,Burglary,2713,55696147
+2024,Sindh,Cattle theft,471,55696147
+2024,Sindh,Dacoity,561,55696147
+2024,Sindh,Kidnapping,4331,55696147
+2024,Sindh,Murder,1826,55696147
+2024,Sindh,Murder attempt,2625,55696147
+2024,Sindh,Other,74913,55696147
+2024,Sindh,Robbery,4479,55696147
+2024,Sindh,Theft,26250,55696147
+2025,Azad Kashmir,Burglary,337,
+2025,Azad Kashmir,Cattle theft,47,
+2025,Azad Kashmir,Dacoity,2,
+2025,Azad Kashmir,Kidnapping,367,
+2025,Azad Kashmir,Murder,101,
+2025,Azad Kashmir,Murder attempt,215,
+2025,Azad Kashmir,Other,8910,
+2025,Azad Kashmir,Robbery,82,
+2025,Azad Kashmir,Theft,526,
+2025,Balochistan,Burglary,345,14894402
+2025,Balochistan,Cattle theft,81,14894402
+2025,Balochistan,Dacoity,131,14894402
+2025,Balochistan,Kidnapping,447,14894402
+2025,Balochistan,Murder,637,14894402
+2025,Balochistan,Murder attempt,506,14894402
+2025,Balochistan,Other,9134,14894402
+2025,Balochistan,Robbery,363,14894402
+2025,Balochistan,Theft,2916,14894402
+2025,Gilgit-Baltistan,Burglary,113,
+2025,Gilgit-Baltistan,Cattle theft,36,
+2025,Gilgit-Baltistan,Dacoity,1,
+2025,Gilgit-Baltistan,Kidnapping,37,
+2025,Gilgit-Baltistan,Murder,73,
+2025,Gilgit-Baltistan,Murder attempt,97,
+2025,Gilgit-Baltistan,Other,1560,
+2025,Gilgit-Baltistan,Robbery,27,
+2025,Gilgit-Baltistan,Theft,404,
+2025,Islamabad,Burglary,766,2363863
+2025,Islamabad,Cattle theft,60,2363863
+2025,Islamabad,Dacoity,47,2363863
+2025,Islamabad,Kidnapping,223,2363863
+2025,Islamabad,Murder,191,2363863
+2025,Islamabad,Murder attempt,327,2363863
+2025,Islamabad,Other,20186,2363863
+2025,Islamabad,Robbery,1305,2363863
+2025,Islamabad,Theft,4501,2363863
+2025,KP,Burglary,1238,40856097
+2025,KP,Cattle theft,212,40856097
+2025,KP,Dacoity,78,40856097
+2025,KP,Kidnapping,1406,40856097
+2025,KP,Murder,3649,40856097
+2025,KP,Murder attempt,4348,40856097
+2025,KP,Other,177111,40856097
+2025,KP,Robbery,887,40856097
+2025,KP,Theft,3633,40856097
+2025,Punjab,Burglary,26963,127688922
+2025,Punjab,Cattle theft,21830,127688922
+2025,Punjab,Dacoity,353,127688922
+2025,Punjab,Kidnapping,32945,127688922
+2025,Punjab,Murder,4039,127688922
+2025,Punjab,Murder attempt,8136,127688922
+2025,Punjab,Other,648590,127688922
+2025,Punjab,Robbery,41305,127688922
+2025,Punjab,Theft,297368,127688922
+2025,Railways police,Burglary,0,
+2025,Railways police,Cattle theft,0,
+2025,Railways police,Dacoity,3,
+2025,Railways police,Kidnapping,2,
+2025,Railways police,Murder,11,
+2025,Railways police,Murder attempt,4,
+2025,Railways police,Other,4967,
+2025,Railways police,Robbery,11,
+2025,Railways police,Theft,1176,
+2025,Sindh,Burglary,3072,55696147
+2025,Sindh,Cattle theft,498,55696147
+2025,Sindh,Dacoity,638,55696147
+2025,Sindh,Kidnapping,5289,55696147
+2025,Sindh,Murder,2018,55696147
+2025,Sindh,Murder attempt,3005,55696147
+2025,Sindh,Other,74402,55696147
+2025,Sindh,Robbery,4781,55696147
+2025,Sindh,Theft,25849,55696147

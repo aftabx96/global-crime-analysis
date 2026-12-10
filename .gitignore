@@ -1,0 +1,17 @@
+# Big data files (GitHub does not accept files over 100 MB)
+data/new data/
+data/global_crimes_raw.csv
+data/global_crimes_clean.csv
+dashboard/dashboard_data.csv
+
+# Raw downloads: keep only the small Pakistan and Wikipedia files
+data/raw/*
+!data/raw/pakistan_pbs/
+!data/raw/pakistan_aggregate_stats.csv
+!data/raw/wikipedia_homicide_rates.csv
+
+# Old backups and temporary files
+old/
+.pbi/
+.ipynb_checkpoints/
+__pycache__/

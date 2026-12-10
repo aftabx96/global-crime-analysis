@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Crime Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ca56c5dc-0ee5-43ef-8788-7c8092d43592"
+  }
+}

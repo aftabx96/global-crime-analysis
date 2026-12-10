@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Crime Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "5a369fa8-1e4e-4c9f-b838-9dcbf4a15a2a"
+  }
+}

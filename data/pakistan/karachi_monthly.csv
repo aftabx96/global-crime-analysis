@@ -1,0 +1,473 @@
+Month,Crime Type,Cases
+2022-01-01,Bike snatched,419
+2022-01-01,Bike stolen,3908
+2022-01-01,Car snatched,16
+2022-01-01,Car stolen,184
+2022-01-01,Extortion,1
+2022-01-01,Homicide,44
+2022-01-01,Kidnapping for ransom,1
+2022-01-01,Phone snatched,2499
+2022-02-01,Bike snatched,405
+2022-02-01,Bike stolen,4081
+2022-02-01,Car snatched,15
+2022-02-01,Car stolen,171
+2022-02-01,Extortion,1
+2022-02-01,Homicide,34
+2022-02-01,Kidnapping for ransom,0
+2022-02-01,Phone snatched,2199
+2022-03-01,Bike snatched,426
+2022-03-01,Bike stolen,4285
+2022-03-01,Car snatched,16
+2022-03-01,Car stolen,204
+2022-03-01,Extortion,0
+2022-03-01,Homicide,43
+2022-03-01,Kidnapping for ransom,1
+2022-03-01,Phone snatched,2416
+2022-04-01,Bike snatched,353
+2022-04-01,Bike stolen,3952
+2022-04-01,Car snatched,12
+2022-04-01,Car stolen,181
+2022-04-01,Extortion,0
+2022-04-01,Homicide,46
+2022-04-01,Kidnapping for ransom,1
+2022-04-01,Phone snatched,2118
+2022-05-01,Bike snatched,383
+2022-05-01,Bike stolen,4454
+2022-05-01,Car snatched,12
+2022-05-01,Car stolen,174
+2022-05-01,Extortion,1
+2022-05-01,Homicide,65
+2022-05-01,Kidnapping for ransom,0
+2022-05-01,Phone snatched,2658
+2022-06-01,Bike snatched,456
+2022-06-01,Bike stolen,4197
+2022-06-01,Car snatched,10
+2022-06-01,Car stolen,178
+2022-06-01,Extortion,0
+2022-06-01,Homicide,44
+2022-06-01,Kidnapping for ransom,4
+2022-06-01,Phone snatched,2600
+2022-07-01,Bike snatched,393
+2022-07-01,Bike stolen,3984
+2022-07-01,Car snatched,15
+2022-07-01,Car stolen,145
+2022-07-01,Extortion,0
+2022-07-01,Homicide,52
+2022-07-01,Kidnapping for ransom,0
+2022-07-01,Phone snatched,2154
+2022-08-01,Bike snatched,450
+2022-08-01,Bike stolen,4869
+2022-08-01,Car snatched,12
+2022-08-01,Car stolen,155
+2022-08-01,Extortion,1
+2022-08-01,Homicide,44
+2022-08-01,Kidnapping for ransom,1
+2022-08-01,Phone snatched,2677
+2022-09-01,Bike snatched,427
+2022-09-01,Bike stolen,4553
+2022-09-01,Car snatched,19
+2022-09-01,Car stolen,169
+2022-09-01,Extortion,1
+2022-09-01,Homicide,56
+2022-09-01,Kidnapping for ransom,2
+2022-09-01,Phone snatched,2446
+2022-10-01,Bike snatched,446
+2022-10-01,Bike stolen,4659
+2022-10-01,Car snatched,8
+2022-10-01,Car stolen,203
+2022-10-01,Extortion,3
+2022-10-01,Homicide,57
+2022-10-01,Kidnapping for ransom,2
+2022-10-01,Phone snatched,2260
+2022-11-01,Bike snatched,424
+2022-11-01,Bike stolen,4626
+2022-11-01,Car snatched,10
+2022-11-01,Car stolen,142
+2022-11-01,Extortion,4
+2022-11-01,Homicide,54
+2022-11-01,Kidnapping for ransom,1
+2022-11-01,Phone snatched,2372
+2022-12-01,Bike snatched,388
+2022-12-01,Bike stolen,4333
+2022-12-01,Car snatched,16
+2022-12-01,Car stolen,199
+2022-12-01,Extortion,0
+2022-12-01,Homicide,54
+2022-12-01,Kidnapping for ransom,0
+2022-12-01,Phone snatched,2162
+2023-01-01,Bike snatched,420
+2023-01-01,Bike stolen,4223
+2023-01-01,Car snatched,13
+2023-01-01,Car stolen,214
+2023-01-01,Extortion,0
+2023-01-01,Homicide,50
+2023-01-01,Kidnapping for ransom,1
+2023-01-01,Phone snatched,2379
+2023-02-01,Bike snatched,326
+2023-02-01,Bike stolen,4054
+2023-02-01,Car snatched,15
+2023-02-01,Car stolen,163
+2023-02-01,Extortion,4
+2023-02-01,Homicide,49
+2023-02-01,Kidnapping for ransom,0
+2023-02-01,Phone snatched,2255
+2023-03-01,Bike snatched,527
+2023-03-01,Bike stolen,4530
+2023-03-01,Car snatched,14
+2023-03-01,Car stolen,174
+2023-03-01,Extortion,0
+2023-03-01,Homicide,47
+2023-03-01,Kidnapping for ransom,0
+2023-03-01,Phone snatched,2577
+2023-04-01,Bike snatched,465
+2023-04-01,Bike stolen,4408
+2023-04-01,Car snatched,18
+2023-04-01,Car stolen,143
+2023-04-01,Extortion,1
+2023-04-01,Homicide,40
+2023-04-01,Kidnapping for ransom,1
+2023-04-01,Phone snatched,2253
+2023-05-01,Bike snatched,628
+2023-05-01,Bike stolen,4580
+2023-05-01,Car snatched,18
+2023-05-01,Car stolen,147
+2023-05-01,Extortion,3
+2023-05-01,Homicide,69
+2023-05-01,Kidnapping for ransom,0
+2023-05-01,Phone snatched,2472
+2023-06-01,Bike snatched,604
+2023-06-01,Bike stolen,4144
+2023-06-01,Car snatched,34
+2023-06-01,Car stolen,159
+2023-06-01,Extortion,3
+2023-06-01,Homicide,55
+2023-06-01,Kidnapping for ransom,2
+2023-06-01,Phone snatched,2200
+2023-07-01,Bike snatched,569
+2023-07-01,Bike stolen,4343
+2023-07-01,Car snatched,12
+2023-07-01,Car stolen,146
+2023-07-01,Extortion,1
+2023-07-01,Homicide,59
+2023-07-01,Kidnapping for ransom,2
+2023-07-01,Phone snatched,2092
+2023-08-01,Bike snatched,790
+2023-08-01,Bike stolen,4604
+2023-08-01,Car snatched,48
+2023-08-01,Car stolen,183
+2023-08-01,Extortion,2
+2023-08-01,Homicide,50
+2023-08-01,Kidnapping for ransom,2
+2023-08-01,Phone snatched,2582
+2023-09-01,Bike snatched,730
+2023-09-01,Bike stolen,4669
+2023-09-01,Car snatched,15
+2023-09-01,Car stolen,192
+2023-09-01,Extortion,2
+2023-09-01,Homicide,62
+2023-09-01,Kidnapping for ransom,1
+2023-09-01,Phone snatched,2464
+2023-10-01,Bike snatched,817
+2023-10-01,Bike stolen,4396
+2023-10-01,Car snatched,25
+2023-10-01,Car stolen,182
+2023-10-01,Extortion,10
+2023-10-01,Homicide,62
+2023-10-01,Kidnapping for ransom,3
+2023-10-01,Phone snatched,2446
+2023-11-01,Bike snatched,694
+2023-11-01,Bike stolen,4030
+2023-11-01,Car snatched,26
+2023-11-01,Car stolen,163
+2023-11-01,Extortion,13
+2023-11-01,Homicide,52
+2023-11-01,Kidnapping for ransom,2
+2023-11-01,Phone snatched,2272
+2023-12-01,Bike snatched,729
+2023-12-01,Bike stolen,4048
+2023-12-01,Car snatched,26
+2023-12-01,Car stolen,180
+2023-12-01,Extortion,11
+2023-12-01,Homicide,52
+2023-12-01,Kidnapping for ransom,3
+2023-12-01,Phone snatched,2095
+2024-01-01,Bike snatched,863
+2024-01-01,Bike stolen,4454
+2024-01-01,Car snatched,17
+2024-01-01,Car stolen,163
+2024-01-01,Extortion,9
+2024-01-01,Homicide,50
+2024-01-01,Kidnapping for ransom,4
+2024-01-01,Phone snatched,2305
+2024-02-01,Bike snatched,916
+2024-02-01,Bike stolen,4221
+2024-02-01,Car snatched,33
+2024-02-01,Car stolen,138
+2024-02-01,Extortion,11
+2024-02-01,Homicide,56
+2024-02-01,Kidnapping for ransom,0
+2024-02-01,Phone snatched,1989
+2024-03-01,Bike snatched,968
+2024-03-01,Bike stolen,4546
+2024-03-01,Car snatched,22
+2024-03-01,Car stolen,141
+2024-03-01,Extortion,5
+2024-03-01,Homicide,48
+2024-03-01,Kidnapping for ransom,1
+2024-03-01,Phone snatched,1808
+2024-04-01,Bike snatched,612
+2024-04-01,Bike stolen,3572
+2024-04-01,Car snatched,19
+2024-04-01,Car stolen,143
+2024-04-01,Extortion,15
+2024-04-01,Homicide,59
+2024-04-01,Kidnapping for ransom,1
+2024-04-01,Phone snatched,1368
+2024-05-01,Bike snatched,711
+2024-05-01,Bike stolen,3103
+2024-05-01,Car snatched,19
+2024-05-01,Car stolen,145
+2024-05-01,Extortion,7
+2024-05-01,Homicide,45
+2024-05-01,Kidnapping for ransom,3
+2024-05-01,Phone snatched,1420
+2024-06-01,Bike snatched,564
+2024-06-01,Bike stolen,2792
+2024-06-01,Car snatched,24
+2024-06-01,Car stolen,135
+2024-06-01,Extortion,6
+2024-06-01,Homicide,40
+2024-06-01,Kidnapping for ransom,0
+2024-06-01,Phone snatched,1433
+2024-07-01,Bike snatched,610
+2024-07-01,Bike stolen,3076
+2024-07-01,Car snatched,19
+2024-07-01,Car stolen,164
+2024-07-01,Extortion,4
+2024-07-01,Homicide,58
+2024-07-01,Kidnapping for ransom,3
+2024-07-01,Phone snatched,1490
+2024-08-01,Bike snatched,656
+2024-08-01,Bike stolen,3385
+2024-08-01,Car snatched,23
+2024-08-01,Car stolen,150
+2024-08-01,Extortion,6
+2024-08-01,Homicide,48
+2024-08-01,Kidnapping for ransom,3
+2024-08-01,Phone snatched,1737
+2024-09-01,Bike snatched,621
+2024-09-01,Bike stolen,3361
+2024-09-01,Car snatched,31
+2024-09-01,Car stolen,159
+2024-09-01,Extortion,5
+2024-09-01,Homicide,36
+2024-09-01,Kidnapping for ransom,2
+2024-09-01,Phone snatched,1651
+2024-10-01,Bike snatched,674
+2024-10-01,Bike stolen,3233
+2024-10-01,Car snatched,28
+2024-10-01,Car stolen,165
+2024-10-01,Extortion,12
+2024-10-01,Homicide,38
+2024-10-01,Kidnapping for ransom,2
+2024-10-01,Phone snatched,1576
+2024-11-01,Bike snatched,516
+2024-11-01,Bike stolen,2950
+2024-11-01,Car snatched,24
+2024-11-01,Car stolen,151
+2024-11-01,Extortion,6
+2024-11-01,Homicide,33
+2024-11-01,Kidnapping for ransom,0
+2024-11-01,Phone snatched,1436
+2024-12-01,Bike snatched,493
+2024-12-01,Bike stolen,3165
+2024-12-01,Car snatched,24
+2024-12-01,Car stolen,148
+2024-12-01,Extortion,3
+2024-12-01,Homicide,32
+2024-12-01,Kidnapping for ransom,1
+2024-12-01,Phone snatched,1426
+2025-01-01,Bike snatched,617
+2025-01-01,Bike stolen,3413
+2025-01-01,Car snatched,31
+2025-01-01,Car stolen,151
+2025-01-01,Extortion,11
+2025-01-01,Homicide,54
+2025-01-01,Kidnapping for ransom,3
+2025-01-01,Phone snatched,1585
+2025-02-01,Bike snatched,549
+2025-02-01,Bike stolen,3224
+2025-02-01,Car snatched,36
+2025-02-01,Car stolen,159
+2025-02-01,Extortion,4
+2025-02-01,Homicide,36
+2025-02-01,Kidnapping for ransom,1
+2025-02-01,Phone snatched,1402
+2025-03-01,Bike snatched,574
+2025-03-01,Bike stolen,3605
+2025-03-01,Car snatched,21
+2025-03-01,Car stolen,139
+2025-03-01,Extortion,9
+2025-03-01,Homicide,42
+2025-03-01,Kidnapping for ransom,1
+2025-03-01,Phone snatched,1312
+2025-04-01,Bike snatched,569
+2025-04-01,Bike stolen,3176
+2025-04-01,Car snatched,19
+2025-04-01,Car stolen,131
+2025-04-01,Extortion,5
+2025-04-01,Homicide,53
+2025-04-01,Kidnapping for ransom,3
+2025-04-01,Phone snatched,1364
+2025-05-01,Bike snatched,702
+2025-05-01,Bike stolen,3292
+2025-05-01,Car snatched,31
+2025-05-01,Car stolen,166
+2025-05-01,Extortion,3
+2025-05-01,Homicide,66
+2025-05-01,Kidnapping for ransom,0
+2025-05-01,Phone snatched,1489
+2025-06-01,Bike snatched,585
+2025-06-01,Bike stolen,3298
+2025-06-01,Car snatched,23
+2025-06-01,Car stolen,115
+2025-06-01,Extortion,7
+2025-06-01,Homicide,33
+2025-06-01,Kidnapping for ransom,2
+2025-06-01,Phone snatched,1436
+2025-07-01,Bike snatched,502
+2025-07-01,Bike stolen,3357
+2025-07-01,Car snatched,22
+2025-07-01,Car stolen,197
+2025-07-01,Extortion,5
+2025-07-01,Homicide,52
+2025-07-01,Kidnapping for ransom,1
+2025-07-01,Phone snatched,1603
+2025-08-01,Bike snatched,507
+2025-08-01,Bike stolen,3332
+2025-08-01,Car snatched,31
+2025-08-01,Car stolen,204
+2025-08-01,Extortion,1
+2025-08-01,Homicide,54
+2025-08-01,Kidnapping for ransom,0
+2025-08-01,Phone snatched,1480
+2025-09-01,Bike snatched,517
+2025-09-01,Bike stolen,3181
+2025-09-01,Car snatched,27
+2025-09-01,Car stolen,172
+2025-09-01,Extortion,11
+2025-09-01,Homicide,51
+2025-09-01,Kidnapping for ransom,0
+2025-09-01,Phone snatched,1542
+2025-10-01,Bike snatched,565
+2025-10-01,Bike stolen,3119
+2025-10-01,Car snatched,25
+2025-10-01,Car stolen,153
+2025-10-01,Extortion,18
+2025-10-01,Homicide,48
+2025-10-01,Kidnapping for ransom,1
+2025-10-01,Phone snatched,1662
+2025-11-01,Bike snatched,391
+2025-11-01,Bike stolen,2752
+2025-11-01,Car snatched,19
+2025-11-01,Car stolen,141
+2025-11-01,Extortion,15
+2025-11-01,Homicide,39
+2025-11-01,Kidnapping for ransom,1
+2025-11-01,Phone snatched,1403
+2025-12-01,Bike snatched,341
+2025-12-01,Bike stolen,2764
+2025-12-01,Car snatched,24
+2025-12-01,Car stolen,131
+2025-12-01,Extortion,11
+2025-12-01,Homicide,39
+2025-12-01,Kidnapping for ransom,2
+2025-12-01,Phone snatched,1397
+2026-01-01,Bike snatched,417
+2026-01-01,Bike stolen,3092
+2026-01-01,Car snatched,18
+2026-01-01,Car stolen,138
+2026-01-01,Extortion,19
+2026-01-01,Homicide,50
+2026-01-01,Kidnapping for ransom,0
+2026-01-01,Phone snatched,1441
+2026-02-01,Bike snatched,452
+2026-02-01,Bike stolen,2726
+2026-02-01,Car snatched,22
+2026-02-01,Car stolen,143
+2026-02-01,Extortion,27
+2026-02-01,Homicide,40
+2026-02-01,Kidnapping for ransom,1
+2026-02-01,Phone snatched,1237
+2026-03-01,Bike snatched,440
+2026-03-01,Bike stolen,3027
+2026-03-01,Car snatched,17
+2026-03-01,Car stolen,140
+2026-03-01,Extortion,6
+2026-03-01,Homicide,44
+2026-03-01,Kidnapping for ransom,1
+2026-03-01,Phone snatched,1265
+2026-04-01,Bike snatched,469
+2026-04-01,Bike stolen,2723
+2026-04-01,Car snatched,22
+2026-04-01,Car stolen,111
+2026-04-01,Extortion,9
+2026-04-01,Homicide,42
+2026-04-01,Kidnapping for ransom,1
+2026-04-01,Phone snatched,1624
+2026-05-01,Bike snatched,445
+2026-05-01,Bike stolen,2240
+2026-05-01,Car snatched,20
+2026-05-01,Car stolen,106
+2026-05-01,Extortion,10
+2026-05-01,Homicide,56
+2026-05-01,Kidnapping for ransom,0
+2026-05-01,Phone snatched,1860
+2026-06-01,Bike snatched,374
+2026-06-01,Bike stolen,2419
+2026-06-01,Car snatched,8
+2026-06-01,Car stolen,101
+2026-06-01,Extortion,9
+2026-06-01,Homicide,40
+2026-06-01,Kidnapping for ransom,0
+2026-06-01,Phone snatched,1689
+2026-07-01,Bike snatched,492
+2026-07-01,Bike stolen,2648
+2026-07-01,Car snatched,12
+2026-07-01,Car stolen,110
+2026-07-01,Extortion,18
+2026-07-01,Homicide,40
+2026-07-01,Kidnapping for ransom,0
+2026-07-01,Phone snatched,1846
+2026-08-01,Bike snatched,502
+2026-08-01,Bike stolen,2678
+2026-08-01,Car snatched,16
+2026-08-01,Car stolen,124
+2026-08-01,Extortion,8
+2026-08-01,Homicide,44
+2026-08-01,Kidnapping for ransom,0
+2026-08-01,Phone snatched,1884
+2026-09-01,Bike snatched,430
+2026-09-01,Bike stolen,2374
+2026-09-01,Car snatched,20
+2026-09-01,Car stolen,97
+2026-09-01,Extortion,6
+2026-09-01,Homicide,52
+2026-09-01,Kidnapping for ransom,0
+2026-09-01,Phone snatched,1859
+2026-10-01,Bike snatched,361
+2026-10-01,Bike stolen,2295
+2026-10-01,Car snatched,8
+2026-10-01,Car stolen,97
+2026-10-01,Extortion,5
+2026-10-01,Homicide,36
+2026-10-01,Kidnapping for ransom,0
+2026-10-01,Phone snatched,1963
+2026-11-01,Bike snatched,334
+2026-11-01,Bike stolen,2097
+2026-11-01,Car snatched,8
+2026-11-01,Car stolen,85
+2026-11-01,Extortion,6
+2026-11-01,Homicide,50
+2026-11-01,Kidnapping for ransom,1
+2026-11-01,Phone snatched,1648

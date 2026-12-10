@@ -1,0 +1,426 @@
+{
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "Crimes",
+        "columns": [
+          {
+            "name": "Place",
+            "dataType": "string",
+            "sourceColumn": "Place",
+            "summarizeBy": "none",
+            "lineageTag": "22483331-00c8-5c88-b4f3-ce9e3bb9cafb"
+          },
+          {
+            "name": "Country",
+            "dataType": "string",
+            "sourceColumn": "Country",
+            "summarizeBy": "none",
+            "lineageTag": "99a7bd85-c7e8-51d4-8afc-0c499e805e4e"
+          },
+          {
+            "name": "Crime Type",
+            "dataType": "string",
+            "sourceColumn": "Crime Type",
+            "summarizeBy": "none",
+            "lineageTag": "edbd70c8-f618-5318-a6cb-25e5576318db"
+          },
+          {
+            "name": "Crime Family",
+            "dataType": "string",
+            "sourceColumn": "Crime Family",
+            "summarizeBy": "none",
+            "lineageTag": "9a3b1c32-a4da-5be2-a221-21745797c056"
+          },
+          {
+            "name": "Date",
+            "dataType": "dateTime",
+            "sourceColumn": "Date",
+            "summarizeBy": "none",
+            "lineageTag": "23517355-20eb-5670-81e1-450f55eefe61",
+            "formatString": "yyyy-mm-dd"
+          },
+          {
+            "name": "Month",
+            "dataType": "dateTime",
+            "sourceColumn": "Month",
+            "summarizeBy": "none",
+            "lineageTag": "b22f3655-6b52-55e1-bcc0-fdf8dce45b9b",
+            "formatString": "mmm yyyy"
+          },
+          {
+            "name": "Year",
+            "dataType": "int64",
+            "sourceColumn": "Year",
+            "summarizeBy": "none",
+            "lineageTag": "34b83582-c758-544a-acde-773785dca861",
+            "formatString": "0"
+          },
+          {
+            "name": "Arrest",
+            "dataType": "string",
+            "sourceColumn": "Arrest",
+            "summarizeBy": "none",
+            "lineageTag": "19c6dc17-a9b0-573b-8352-0249adb66136"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Crimes",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    // 1. Load the file",
+                "    Source = Csv.Document(File.Contents(\"D:\\Projects\\Globle Crime Analysis - Data Science Project\\dashboard\\dashboard_data.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    // 2. Set the data types",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\", {{\"date\", type datetime}, {\"latitude\", type number}, {\"longitude\", type number}}, \"en-US\"),",
+                "    // 3. Remove rows with no date",
+                "    #\"Removed Missing Dates\" = Table.SelectRows(#\"Changed Type\", each [date] <> null),",
+                "    // 4. Give each source a clear name, and drop the UK city-centre file because it overlaps England & Wales",
+                "    Places = #table(type table [source = text, Place = text, First = date, Last = date], {",
+                "        {\"chicago\", \"Chicago\", #date(2025,1,1), Date.EndOfMonth(#date(2026,9,1))},",
+                "        {\"chicago_2025\", \"Chicago\", #date(2025,1,1), Date.EndOfMonth(#date(2026,9,1))},",
+                "        {\"los_angeles\", \"Los Angeles\", #date(2023,10,1), Date.EndOfMonth(#date(2024,12,1))},",
+                "        {\"new_york\", \"New York\", #date(2026,4,1), Date.EndOfMonth(#date(2026,6,1))},",
+                "        {\"san_francisco\", \"San Francisco\", #date(2025,4,1), Date.EndOfMonth(#date(2026,9,1))},",
+                "        {\"toronto\", \"Toronto\", #date(2014,1,1), Date.EndOfMonth(#date(2026,8,1))},",
+                "        {\"uk_national\", \"England & Wales\", #date(2023,9,1), Date.EndOfMonth(#date(2026,8,1))},",
+                "        {\"pakistan_terror_attacks\", \"Pakistan incidents\", #date(1974,1,1), Date.EndOfMonth(#date(2017,12,1))},",
+                "        {\"pakistan_mukhbir\", \"Pakistan incidents\", #date(2018,8,1), Date.EndOfMonth(#date(2020,3,1))}",
+                "    }),",
+                "    #\"Matched Places\" = Table.NestedJoin(#\"Removed Missing Dates\", {\"source\"}, Places, {\"source\"}, \"p\", JoinKind.Inner),",
+                "    #\"Expanded Places\" = Table.ExpandTableColumn(#\"Matched Places\", \"p\", {\"Place\", \"First\", \"Last\"}),",
+                "    // 5. Keep only complete months",
+                "    #\"Added Date\" = Table.AddColumn(#\"Expanded Places\", \"Date\", each DateTime.Date([date]), type date),",
+                "    #\"Kept Complete Months\" = Table.SelectRows(#\"Added Date\", each [Date] >= [First] and [Date] <= [Last]),",
+                "    // 6. Add new columns",
+                "    #\"Added Month\" = Table.AddColumn(#\"Kept Complete Months\", \"Month\", each Date.StartOfMonth([Date]), type date),",
+                "    #\"Added Year\" = Table.AddColumn(#\"Added Month\", \"Year\", each Date.Year([Date]), Int64.Type),",
+                "    #\"Added Arrest\" = Table.AddColumn(#\"Added Year\", \"Arrest\", each if [arrest_made] = \"true\" then \"Yes\" else if [arrest_made] = \"false\" then \"No\" else \"Not recorded\", type text),",
+                "    // 7. Group the 14 crime types into 4 families, so charts stay readable",
+                "    #\"Added Family\" = Table.AddColumn(#\"Added Arrest\", \"Crime Family\", each",
+                "        if List.Contains({\"Violence\", \"Homicide\", \"Sexual offence\", \"Robbery\", \"Terrorism\"}, [crime_group]) then \"Against people\"",
+                "        else if List.Contains({\"Theft\", \"Vehicle theft\", \"Burglary\", \"Criminal damage\", \"Fraud\"}, [crime_group]) then \"Property\"",
+                "        else if List.Contains({\"Drugs\", \"Weapons\", \"Public order\"}, [crime_group]) then \"Drugs, weapons, public order\"",
+                "        else \"Other\", type text),",
+                "    // 8. Keep and rename the columns we need",
+                "    #\"Chosen Columns\" = Table.SelectColumns(#\"Added Family\", {\"Place\", \"country\", \"crime_group\", \"Crime Family\", \"Date\", \"Month\", \"Year\", \"Arrest\"}),",
+                "    #\"Renamed Columns\" = Table.RenameColumns(#\"Chosen Columns\", {{\"country\", \"Country\"}, {\"crime_group\", \"Crime Type\"}})",
+                "in",
+                "    #\"Renamed Columns\""
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Total Crimes",
+            "expression": "COUNTROWS(Crimes)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Arrest Rate",
+            "expression": "DIVIDE(CALCULATE([Total Crimes], Crimes[Arrest] = \"Yes\"), CALCULATE([Total Crimes], Crimes[Arrest] IN {\"Yes\", \"No\"}))",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Number of Places",
+            "expression": "DISTINCTCOUNT(Crimes[Place])",
+            "formatString": "0"
+          },
+          {
+            "name": "Most Common Crime",
+            "expression": "MAXX(TOPN(1, FILTER(VALUES(Crimes[Crime Type]), Crimes[Crime Type] <> \"Other\"), [Total Crimes]), Crimes[Crime Type])"
+          }
+        ]
+      },
+      {
+        "name": "Pakistan Provinces",
+        "columns": [
+          {
+            "name": "Year",
+            "dataType": "int64",
+            "sourceColumn": "Year",
+            "summarizeBy": "none",
+            "lineageTag": "e4c8d937-c99c-544b-8a34-c051db3e4240",
+            "formatString": "0"
+          },
+          {
+            "name": "Province",
+            "dataType": "string",
+            "sourceColumn": "Province",
+            "summarizeBy": "none",
+            "lineageTag": "a6b955df-62fe-50b4-aeb0-8f670c5cadcb"
+          },
+          {
+            "name": "Crime Type",
+            "dataType": "string",
+            "sourceColumn": "Crime Type",
+            "summarizeBy": "none",
+            "lineageTag": "235ffe36-8668-5c1c-8358-b59af9a8b877"
+          },
+          {
+            "name": "Cases",
+            "dataType": "int64",
+            "sourceColumn": "Cases",
+            "summarizeBy": "none",
+            "lineageTag": "117d3fd3-9a65-5dc2-abe8-2ff2e18eeb90",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Population",
+            "dataType": "int64",
+            "sourceColumn": "Population",
+            "summarizeBy": "none",
+            "lineageTag": "ee97891d-2efe-50c1-931b-92aaa7595330",
+            "formatString": "#,0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Pakistan Provinces",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    // 1. Load the file",
+                "    Source = Csv.Document(File.Contents(\"D:\\Projects\\Globle Crime Analysis - Data Science Project\\data\\pakistan\\pakistan_provinces.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    // 2. Set the data types",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\", {{\"Year\", Int64.Type}, {\"Province\", type text}, {\"Crime Type\", type text}, {\"Cases\", Int64.Type}, {\"Population\", Int64.Type}}, \"en-US\"),",
+                "    // 3. Remove rows with no cases",
+                "    #\"Filtered Rows\" = Table.SelectRows(#\"Changed Type\", each [Cases] > 0)",
+                "in",
+                "    #\"Filtered Rows\""
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Reported Cases",
+            "expression": "SUM('Pakistan Provinces'[Cases])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Latest Year Cases",
+            "expression": "VAR y = MAX('Pakistan Provinces'[Year]) RETURN CALCULATE([Reported Cases], 'Pakistan Provinces'[Year] = y)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Latest Year Murders",
+            "expression": "VAR y = MAX('Pakistan Provinces'[Year]) RETURN CALCULATE([Reported Cases], 'Pakistan Provinces'[Year] = y, 'Pakistan Provinces'[Crime Type] = \"Murder\")",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Change From Year Before",
+            "expression": "VAR y = MAX('Pakistan Provinces'[Year]) VAR LastYear = CALCULATE([Reported Cases], 'Pakistan Provinces'[Year] = y - 1) RETURN DIVIDE([Latest Year Cases] - LastYear, LastYear)",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Latest Year Named Crimes",
+            "expression": "IF(SELECTEDVALUE('Pakistan Provinces'[Crime Type]) <> \"Other\", [Latest Year Cases])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Murders per 100K",
+            "expression": "DIVIDE([Latest Year Murders], MAX('Pakistan Provinces'[Population])) * 100000",
+            "formatString": "0.0"
+          }
+        ]
+      },
+      {
+        "name": "Pakistan Yearly",
+        "columns": [
+          {
+            "name": "Year",
+            "dataType": "int64",
+            "sourceColumn": "Year",
+            "summarizeBy": "none",
+            "lineageTag": "d5a5255e-75df-5c17-a0c6-8db3c9aed8cc",
+            "formatString": "0"
+          },
+          {
+            "name": "All Crimes",
+            "dataType": "int64",
+            "sourceColumn": "All Crimes",
+            "summarizeBy": "none",
+            "lineageTag": "0fc3d8a7-951e-547e-98be-a52d67998b87",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Murders",
+            "dataType": "int64",
+            "sourceColumn": "Murders",
+            "summarizeBy": "none",
+            "lineageTag": "cd2fdcf8-69a0-5e54-b6fe-e8cfcfd438bc",
+            "formatString": "#,0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Pakistan Yearly",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    // 1. Load the file",
+                "    Source = Csv.Document(File.Contents(\"D:\\Projects\\Globle Crime Analysis - Data Science Project\\data\\pakistan\\pakistan_yearly.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    // 2. Set the data types",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\", {{\"Year\", Int64.Type}, {\"All Crimes\", Int64.Type}, {\"Murders\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    #\"Changed Type\""
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Yearly Crimes",
+            "expression": "SUM('Pakistan Yearly'[All Crimes])",
+            "formatString": "#,0"
+          }
+        ]
+      },
+      {
+        "name": "Pakistan Monthly",
+        "columns": [
+          {
+            "name": "Year",
+            "dataType": "int64",
+            "sourceColumn": "Year",
+            "summarizeBy": "none",
+            "lineageTag": "07ddac4f-610d-5d07-af85-28e2b221bca4",
+            "formatString": "0"
+          },
+          {
+            "name": "Month Number",
+            "dataType": "int64",
+            "sourceColumn": "Month Number",
+            "summarizeBy": "none",
+            "lineageTag": "4e9b3a2a-4de4-5fb8-9afe-f6e8cecf5db0",
+            "formatString": "0"
+          },
+          {
+            "name": "Month",
+            "dataType": "string",
+            "sourceColumn": "Month",
+            "summarizeBy": "none",
+            "lineageTag": "56db5efd-0929-57e0-bf64-78ab2e97064a",
+            "sortByColumn": "Month Number"
+          },
+          {
+            "name": "Murders",
+            "dataType": "int64",
+            "sourceColumn": "Murders",
+            "summarizeBy": "none",
+            "lineageTag": "0be55573-23cf-54be-8ea5-ff9cd2632e65",
+            "formatString": "#,0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Pakistan Monthly",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    // 1. Load the file",
+                "    Source = Csv.Document(File.Contents(\"D:\\Projects\\Globle Crime Analysis - Data Science Project\\data\\pakistan\\pakistan_monthly_murders.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    // 2. Set the data types",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\", {{\"Year\", Int64.Type}, {\"Month Number\", Int64.Type}, {\"Murders\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    #\"Changed Type\""
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Monthly Murders",
+            "expression": "SUM('Pakistan Monthly'[Murders])",
+            "formatString": "#,0"
+          }
+        ]
+      },
+      {
+        "name": "Karachi",
+        "columns": [
+          {
+            "name": "Month",
+            "dataType": "dateTime",
+            "sourceColumn": "Month",
+            "summarizeBy": "none",
+            "lineageTag": "005ad15c-6a9c-51b2-8490-9653de1d66bf",
+            "formatString": "mmm yyyy"
+          },
+          {
+            "name": "Crime Type",
+            "dataType": "string",
+            "sourceColumn": "Crime Type",
+            "summarizeBy": "none",
+            "lineageTag": "f5234825-6587-50f2-9ece-dc7a409e63fe"
+          },
+          {
+            "name": "Cases",
+            "dataType": "int64",
+            "sourceColumn": "Cases",
+            "summarizeBy": "none",
+            "lineageTag": "ed1436a2-da41-5c69-8db2-fce1e04e03c4",
+            "formatString": "#,0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Karachi",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    // 1. Load the file",
+                "    Source = Csv.Document(File.Contents(\"D:\\Projects\\Globle Crime Analysis - Data Science Project\\data\\pakistan\\karachi_monthly.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    // 2. Set the data types",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\", {{\"Month\", type date}, {\"Cases\", Int64.Type}}, \"en-US\"),",
+                "    // 3. Keep the 4 most common street crimes",
+                "    #\"Filtered Rows\" = Table.SelectRows(#\"Changed Type\", each List.Contains({\"Phone snatched\", \"Bike stolen\", \"Bike snatched\", \"Car stolen\"}, [Crime Type]))",
+                "in",
+                "    #\"Filtered Rows\""
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Karachi Cases",
+            "expression": "SUM(Karachi[Cases])",
+            "formatString": "#,0"
+          }
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      }
+    ]
+  }
+}
