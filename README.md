@@ -61,7 +61,10 @@ flowchart LR
 | How many crimes in Pakistan in 2026? | Linear Regression | About 1.53 million, but this model is weaker than simply using last year's number |
 
 **Step 5: Power BI dashboard** (`05_Power_BI/CrimeScope_Final.pbix`)
-4 pages (Chicago, Toronto, UK, Pakistan) with cards, slicers and charts.
+5 pages: an **Overview** that compares all four places (filters, cards, crimes per month, crimes by type, mix of crime and homicide rates), then one page each for Chicago, Toronto, the UK and Pakistan.
+
+![Dashboard overview](05_Power_BI/overview.jpg)
+
 Power Query also cleans and filters the data: it removes duplicates and empty rows, keeps only 2025 for Chicago, trims text, fixes names (for example "NSA" becomes "Not Specified" and "AJK" becomes "Azad Kashmir") and removes bad coordinates.
 
 ---
