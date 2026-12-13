@@ -1,0 +1,241 @@
+Year,Crime Type,Region,Crime Count
+2022,Murder,Punjab,4456
+2022,Attempted Murder,Punjab,8012
+2022,Kidnapping/Abduction,Punjab,21961
+2022,Dacoity,Punjab,529
+2022,Robbery,Punjab,31553
+2022,Burglary,Punjab,16769
+2022,Cattle Theft,Punjab,11802
+2022,M.V. Theft/ Snatching,Punjab,71008
+2022,Other Theft,Punjab,137317
+2022,Miscellaneous,Punjab,456409
+2023,Murder,Punjab,4797
+2023,Attempted Murder,Punjab,8852
+2023,Kidnapping/Abduction,Punjab,25265
+2023,Dacoity,Punjab,747
+2023,Robbery,Punjab,69902
+2023,Burglary,Punjab,33413
+2023,Cattle Theft,Punjab,21933
+2023,M.V. Theft/ Snatching,Punjab,117973
+2023,Other Theft,Punjab,246770
+2023,Miscellaneous,Punjab,565662
+2024,Murder,Punjab,4908
+2024,Attempted Murder,Punjab,9199
+2024,Kidnapping/Abduction,Punjab,28702
+2024,Dacoity,Punjab,548
+2024,Robbery,Punjab,65043
+2024,Burglary,Punjab,34137
+2024,Cattle Theft,Punjab,22996
+2024,M.V. Theft/ Snatching,Punjab,100234
+2024,Other Theft,Punjab,253375
+2024,Miscellaneous,Punjab,601149
+2022,Murder,Sindh,1705
+2022,Attempted Murder,Sindh,2107
+2022,Kidnapping/Abduction,Sindh,4168
+2022,Dacoity,Sindh,631
+2022,Robbery,Sindh,6071
+2022,Burglary,Sindh,3065
+2022,Cattle Theft,Sindh,505
+2022,M.V. Theft/ Snatching,Sindh,27354
+2022,Other Theft,Sindh,3887
+2022,Miscellaneous,Sindh,70006
+2023,Murder,Sindh,1884
+2023,Attempted Murder,Sindh,2677
+2023,Kidnapping/Abduction,Sindh,4102
+2023,Dacoity,Sindh,716
+2023,Robbery,Sindh,5132
+2023,Burglary,Sindh,3055
+2023,Cattle Theft,Sindh,467
+2023,M.V. Theft/ Snatching,Sindh,17096
+2023,Other Theft,Sindh,6945
+2023,Miscellaneous,Sindh,71176
+2024,Murder,Sindh,1826
+2024,Attempted Murder,Sindh,2625
+2024,Kidnapping/Abduction,Sindh,4331
+2024,Dacoity,Sindh,561
+2024,Robbery,Sindh,4479
+2024,Burglary,Sindh,2713
+2024,Cattle Theft,Sindh,471
+2024,M.V. Theft/ Snatching,Sindh,21664
+2024,Other Theft,Sindh,4586
+2024,Miscellaneous,Sindh,74913
+2022,Murder,Khyber Pakhtunkhwa,2955
+2022,Attempted Murder,Khyber Pakhtunkhwa,3670
+2022,Kidnapping/Abduction,Khyber Pakhtunkhwa,776
+2022,Dacoity,Khyber Pakhtunkhwa,82
+2022,Robbery,Khyber Pakhtunkhwa,749
+2022,Burglary,Khyber Pakhtunkhwa,1493
+2022,Cattle Theft,Khyber Pakhtunkhwa,239
+2022,M.V. Theft/ Snatching,Khyber Pakhtunkhwa,2124
+2022,Other Theft,Khyber Pakhtunkhwa,1458
+2022,Miscellaneous,Khyber Pakhtunkhwa,171820
+2023,Murder,Khyber Pakhtunkhwa,3392
+2023,Attempted Murder,Khyber Pakhtunkhwa,3983
+2023,Kidnapping/Abduction,Khyber Pakhtunkhwa,195
+2023,Dacoity,Khyber Pakhtunkhwa,89
+2023,Robbery,Khyber Pakhtunkhwa,971
+2023,Burglary,Khyber Pakhtunkhwa,1575
+2023,Cattle Theft,Khyber Pakhtunkhwa,198
+2023,M.V. Theft/ Snatching,Khyber Pakhtunkhwa,1803
+2023,Other Theft,Khyber Pakhtunkhwa,1560
+2023,Miscellaneous,Khyber Pakhtunkhwa,190468
+2024,Murder,Khyber Pakhtunkhwa,3444
+2024,Attempted Murder,Khyber Pakhtunkhwa,4050
+2024,Kidnapping/Abduction,Khyber Pakhtunkhwa,533
+2024,Dacoity,Khyber Pakhtunkhwa,65
+2024,Robbery,Khyber Pakhtunkhwa,799
+2024,Burglary,Khyber Pakhtunkhwa,1306
+2024,Cattle Theft,Khyber Pakhtunkhwa,212
+2024,M.V. Theft/ Snatching,Khyber Pakhtunkhwa,1928
+2024,Other Theft,Khyber Pakhtunkhwa,1316
+2024,Miscellaneous,Khyber Pakhtunkhwa,203219
+2022,Murder,Balochistan,643
+2022,Attempted Murder,Balochistan,630
+2022,Kidnapping/Abduction,Balochistan,524
+2022,Dacoity,Balochistan,106
+2022,Robbery,Balochistan,413
+2022,Burglary,Balochistan,492
+2022,Cattle Theft,Balochistan,131
+2022,M.V. Theft/ Snatching,Balochistan,2304
+2022,Other Theft,Balochistan,941
+2022,Miscellaneous,Balochistan,13259
+2023,Murder,Balochistan,455
+2023,Attempted Murder,Balochistan,454
+2023,Kidnapping/Abduction,Balochistan,373
+2023,Dacoity,Balochistan,78
+2023,Robbery,Balochistan,270
+2023,Burglary,Balochistan,270
+2023,Cattle Theft,Balochistan,92
+2023,M.V. Theft/ Snatching,Balochistan,1459
+2023,Other Theft,Balochistan,845
+2023,Miscellaneous,Balochistan,9011
+2024,Murder,Balochistan,528
+2024,Attempted Murder,Balochistan,521
+2024,Kidnapping/Abduction,Balochistan,406
+2024,Dacoity,Balochistan,114
+2024,Robbery,Balochistan,326
+2024,Burglary,Balochistan,324
+2024,Cattle Theft,Balochistan,68
+2024,M.V. Theft/ Snatching,Balochistan,1850
+2024,Other Theft,Balochistan,703
+2024,Miscellaneous,Balochistan,8913
+2022,Murder,Islamabad,159
+2022,Attempted Murder,Islamabad,305
+2022,Kidnapping/Abduction,Islamabad,242
+2022,Dacoity,Islamabad,49
+2022,Robbery,Islamabad,2150
+2022,Burglary,Islamabad,1110
+2022,Cattle Theft,Islamabad,336
+2022,M.V. Theft/ Snatching,Islamabad,3674
+2022,Other Theft,Islamabad,2159
+2022,Miscellaneous,Islamabad,11306
+2023,Murder,Islamabad,172
+2023,Attempted Murder,Islamabad,293
+2023,Kidnapping/Abduction,Islamabad,223
+2023,Dacoity,Islamabad,11
+2023,Robbery,Islamabad,2520
+2023,Burglary,Islamabad,935
+2023,Cattle Theft,Islamabad,58
+2023,M.V. Theft/ Snatching,Islamabad,4427
+2023,Other Theft,Islamabad,2002
+2023,Miscellaneous,Islamabad,14507
+2024,Murder,Islamabad,155
+2024,Attempted Murder,Islamabad,240
+2024,Kidnapping/Abduction,Islamabad,238
+2024,Dacoity,Islamabad,46
+2024,Robbery,Islamabad,2169
+2024,Burglary,Islamabad,810
+2024,Cattle Theft,Islamabad,62
+2024,M.V. Theft/ Snatching,Islamabad,4342
+2024,Other Theft,Islamabad,1877
+2024,Miscellaneous,Islamabad,14634
+2022,Murder,Railways,19
+2022,Attempted Murder,Railways,3
+2022,Kidnapping/Abduction,Railways,0
+2022,Dacoity,Railways,1
+2022,Robbery,Railways,5
+2022,Burglary,Railways,0
+2022,Cattle Theft,Railways,0
+2022,M.V. Theft/ Snatching,Railways,11
+2022,Other Theft,Railways,660
+2022,Miscellaneous,Railways,2423
+2023,Murder,Railways,29
+2023,Attempted Murder,Railways,9
+2023,Kidnapping/Abduction,Railways,2
+2023,Dacoity,Railways,5
+2023,Robbery,Railways,7
+2023,Burglary,Railways,0
+2023,Cattle Theft,Railways,1
+2023,M.V. Theft/ Snatching,Railways,19
+2023,Other Theft,Railways,937
+2023,Miscellaneous,Railways,2654
+2024,Murder,Railways,16
+2024,Attempted Murder,Railways,1
+2024,Kidnapping/Abduction,Railways,0
+2024,Dacoity,Railways,3
+2024,Robbery,Railways,4
+2024,Burglary,Railways,0
+2024,Cattle Theft,Railways,0
+2024,M.V. Theft/ Snatching,Railways,16
+2024,Other Theft,Railways,812
+2024,Miscellaneous,Railways,2941
+2022,Murder,Gilgit-Baltistan,62
+2022,Attempted Murder,Gilgit-Baltistan,121
+2022,Kidnapping/Abduction,Gilgit-Baltistan,44
+2022,Dacoity,Gilgit-Baltistan,8
+2022,Robbery,Gilgit-Baltistan,15
+2022,Burglary,Gilgit-Baltistan,141
+2022,Cattle Theft,Gilgit-Baltistan,34
+2022,M.V. Theft/ Snatching,Gilgit-Baltistan,136
+2022,Other Theft,Gilgit-Baltistan,174
+2022,Miscellaneous,Gilgit-Baltistan,1468
+2023,Murder,Gilgit-Baltistan,65
+2023,Attempted Murder,Gilgit-Baltistan,127
+2023,Kidnapping/Abduction,Gilgit-Baltistan,37
+2023,Dacoity,Gilgit-Baltistan,3
+2023,Robbery,Gilgit-Baltistan,20
+2023,Burglary,Gilgit-Baltistan,173
+2023,Cattle Theft,Gilgit-Baltistan,71
+2023,M.V. Theft/ Snatching,Gilgit-Baltistan,195
+2023,Other Theft,Gilgit-Baltistan,207
+2023,Miscellaneous,Gilgit-Baltistan,1449
+2024,Murder,Gilgit-Baltistan,122
+2024,Attempted Murder,Gilgit-Baltistan,224
+2024,Kidnapping/Abduction,Gilgit-Baltistan,108
+2024,Dacoity,Gilgit-Baltistan,6
+2024,Robbery,Gilgit-Baltistan,42
+2024,Burglary,Gilgit-Baltistan,308
+2024,Cattle Theft,Gilgit-Baltistan,71
+2024,M.V. Theft/ Snatching,Gilgit-Baltistan,388
+2024,Other Theft,Gilgit-Baltistan,326
+2024,Miscellaneous,Gilgit-Baltistan,2321
+2022,Murder,AJK,79
+2022,Attempted Murder,AJK,177
+2022,Kidnapping/Abduction,AJK,323
+2022,Dacoity,AJK,11
+2022,Robbery,AJK,64
+2022,Burglary,AJK,282
+2022,Cattle Theft,AJK,84
+2022,M.V. Theft/ Snatching,AJK,315
+2022,Other Theft,AJK,220
+2022,Miscellaneous,AJK,7323
+2023,Murder,AJK,77
+2023,Attempted Murder,AJK,180
+2023,Kidnapping/Abduction,AJK,338
+2023,Dacoity,AJK,4
+2023,Robbery,AJK,90
+2023,Burglary,AJK,372
+2023,Cattle Theft,AJK,70
+2023,M.V. Theft/ Snatching,AJK,379
+2023,Other Theft,AJK,229
+2023,Miscellaneous,AJK,8203
+2024,Murder,AJK,75
+2024,Attempted Murder,AJK,190
+2024,Kidnapping/Abduction,AJK,370
+2024,Dacoity,AJK,2
+2024,Robbery,AJK,94
+2024,Burglary,AJK,377
+2024,Cattle Theft,AJK,77
+2024,M.V. Theft/ Snatching,AJK,432
+2024,Other Theft,AJK,211
+2024,Miscellaneous,AJK,8043

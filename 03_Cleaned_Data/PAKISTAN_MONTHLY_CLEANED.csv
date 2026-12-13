@@ -1,0 +1,349 @@
+Year,Crime Type,Month,Crime Count
+2022,Murder,January ,612
+2022,Attempted Murder,January ,938
+2022,Kidnapping/Abduction,January ,2129
+2022,Dacoity,January ,92
+2022,Robbery,January ,3455
+2022,Burglary,January ,514
+2022,Cattle theft,January ,1340
+2022,Other theft,January ,12570
+2022,Miscellaneous,January ,66058
+2023,Murder,January ,729
+2023,Attempted Murder,January ,1092
+2023,Kidnapping/Abduction,January ,1975
+2023,Dacoity,January ,111
+2023,Robbery,January ,2564
+2023,Burglary,January ,2412
+2023,Cattle theft,January ,1149
+2023,Other theft,January ,14266
+2023,Miscellaneous,January ,62542
+2024,Murder,January ,718
+2024,Attempted Murder,January ,1084
+2024,Rape,January ,253
+2024,Gang Rape,January ,48
+2024,Kidnapping/Abduction,January ,2480
+2024,Dacoity,January ,130
+2024,Robbery,January ,6856
+2024,Burglary,January ,4128
+2024,Cattle theft,January ,2210
+2024,Other theft,January ,22988
+2024,Miscellaneous,January ,87404
+2022,Murder,February,630
+2022,Attempted Murder,February,920
+2022,Kidnapping/Abduction,February,2067
+2022,Dacoity,February,115
+2022,Robbery,February,3390
+2022,Burglary,February,2416
+2022,Cattle theft,February,1168
+2022,Other theft,February,12051
+2022,Miscellaneous,February,61540
+2023,Murder,February,819
+2023,Attempted Murder,February,1161
+2023,Kidnapping/Abduction,February,2319
+2023,Dacoity,February,149
+2023,Robbery,February,8227
+2023,Burglary,February,4401
+2023,Cattle theft,February,3206
+2023,Other theft,February,27796
+2023,Miscellaneous,February,80336
+2024,Murder,February,775
+2024,Attempted Murder,February,1161
+2024,Rape,February,292
+2024,Gang Rape,February,60
+2024,Kidnapping/Abduction,February,2265
+2024,Dacoity,February,113
+2024,Robbery,February,6037
+2024,Burglary,February,3214
+2024,Cattle theft,February,1721
+2024,Other theft,February,19722
+2024,Miscellaneous,February,67475
+2022,Murder,March,795
+2022,Attempted Murder,March,1158
+2022,Kidnapping/Abduction,March,2672
+2022,Dacoity,March,193
+2022,Robbery,March,4252
+2022,Burglary,March,2514
+2022,Cattle theft,March,1098
+2022,Other theft,March,12818
+2022,Miscellaneous,March,75962
+2023,Murder,March,898
+2023,Attempted Murder,March,1393
+2023,Kidnapping/Abduction,March,2548
+2023,Dacoity,March,96
+2023,Robbery,March,8023
+2023,Burglary,March,3850
+2023,Cattle theft,March,2313
+2023,Other theft,March,23834
+2023,Miscellaneous,March,75190
+2024,Murder,March,886
+2024,Attempted Murder,March,1348
+2024,Rape,March,383
+2024,Gang Rape,March,71
+2024,Kidnapping/Abduction,March,2702
+2024,Dacoity,March,122
+2024,Robbery,March,6060
+2024,Burglary,March,3044
+2024,Cattle theft,March,2037
+2024,Other theft,March,21769
+2024,Miscellaneous,March,92192
+2022,Murder,April,841
+2022,Attempted Murder,April,1254
+2022,Kidnapping/Abduction,April,2197
+2022,Dacoity,April,111
+2022,Robbery,April,2886
+2022,Burglary,April,1469
+2022,Cattle theft,April,959
+2022,Other theft,April,900
+2022,Miscellaneous,April,72502
+2023,Murder,April,926
+2023,Attempted Murder,April,1586
+2023,Kidnapping/Abduction,April,2240
+2023,Dacoity,April,171
+2023,Robbery,April,6575
+2023,Burglary,April,2633
+2023,Cattle theft,April,1683
+2023,Other theft,April,19314
+2023,Miscellaneous,April,70077
+2024,Murder,April,967
+2024,Attempted Murder,April,1372
+2024,Rape,April,222
+2024,Gang Rape,April,323
+2024,Kidnapping/Abduction,April,2792
+2024,Dacoity,April,124
+2024,Robbery,April,5529
+2024,Burglary,April,3055
+2024,Cattle theft,April,1724
+2024,Other theft,April,18934
+2024,Miscellaneous,April,79561
+2022,Murder,May,962
+2022,Attempted Murder,May,1598
+2022,Kidnapping/Abduction,May,2942
+2022,Dacoity,May,85
+2022,Robbery,May,3128
+2022,Burglary,May,1975
+2022,Cattle theft,May,956
+2022,Other theft,May,11596
+2022,Miscellaneous,May,71675
+2023,Murder,May,1059
+2023,Attempted Murder,May,1507
+2023,Kidnapping/Abduction,May,3159
+2023,Dacoity,May,195
+2023,Robbery,May,8597
+2023,Burglary,May,3622
+2023,Cattle theft,May,2195
+2023,Other theft,May,22027
+2023,Miscellaneous,May,75986
+2024,Murder,May,1082
+2024,Attempted Murder,May,1701
+2024,Rape,May,552
+2024,Gang Rape,May,103
+2024,Kidnapping/Abduction,May,3458
+2024,Dacoity,May,132
+2024,Robbery,May,6616
+2024,Burglary,May,3018
+2024,Cattle theft,May,2176
+2024,Other theft,May,21205
+2024,Miscellaneous,May,88924
+2022,Murder,June,879
+2022,Attempted Murder,June,1324
+2022,Kidnapping/Abduction,June,2815
+2022,Dacoity,June,161
+2022,Robbery,June,3742
+2022,Burglary,June,2086
+2022,Cattle theft,June,1294
+2022,Other theft,June,13296
+2022,Miscellaneous,June,72924
+2023,Murder,June,1056
+2023,Attempted Murder,June,1527
+2023,Kidnapping/Abduction,June,2733
+2023,Dacoity,June,165
+2023,Robbery,June,7155
+2023,Burglary,June,3279
+2023,Cattle theft,June,2392
+2023,Other theft,June,19928
+2023,Miscellaneous,June,75073
+2024,Murder,June,1088
+2024,Attempted Murder,June,1697
+2024,Rape,June,498
+2024,Gang Rape,June,87
+2024,Kidnapping/Abduction,June,3170
+2024,Dacoity,June,114
+2024,Robbery,June,6456
+2024,Burglary,June,3080
+2024,Cattle theft,June,2176
+2024,Other theft,June,19916
+2024,Miscellaneous,June,88470
+2022,Murder,July,995
+2022,Attempted Murder,July,1433
+2022,Kidnapping/Abduction,July,2405
+2022,Dacoity,July,84
+2022,Robbery,July,3332
+2022,Burglary,July,2208
+2022,Cattle theft,July,1236
+2022,Other theft,July,13089
+2022,Miscellaneous,July,67578
+2023,Murder,July,1035
+2023,Attempted Murder,July,1585
+2023,Kidnapping/Abduction,July,2763
+2023,Dacoity,July,104
+2023,Robbery,July,6788
+2023,Burglary,July,3485
+2023,Cattle theft,July,1322
+2023,Other theft,July,19910
+2023,Miscellaneous,July,66804
+2024,Murder,July,1059
+2024,Attempted Murder,July,1646
+2024,Rape,July,584
+2024,Gang Rape,July,140
+2024,Kidnapping/Abduction,July,3508
+2024,Dacoity,July,104
+2024,Robbery,July,6668
+2024,Burglary,July,3400
+2024,Cattle theft,July,1672
+2024,Other theft,July,23709
+2024,Miscellaneous,July,68847
+2022,Murder,August,1101
+2022,Attempted Murder,August,1589
+2022,Kidnapping/Abduction,August,2649
+2022,Dacoity,August,129
+2022,Robbery,August,3103
+2022,Burglary,August,2315
+2022,Cattle theft,August,1074
+2022,Other theft,August,14965
+2022,Miscellaneous,August,72184
+2023,Murder,August,986
+2023,Attempted Murder,August,1618
+2023,Kidnapping/Abduction,August,3054
+2023,Dacoity,August,152
+2023,Robbery,August,7043
+2023,Burglary,August,3695
+2023,Cattle theft,August,1683
+2023,Other theft,August,24894
+2023,Miscellaneous,August,83569
+2024,Murder,August,1024
+2024,Attempted Murder,August,1548
+2024,Rape,August,292
+2024,Gang Rape,August,474
+2024,Kidnapping/Abduction,August,3462
+2024,Dacoity,August,110
+2024,Robbery,August,7040
+2024,Burglary,August,3774
+2024,Cattle theft,August,2175
+2024,Other theft,August,26647
+2024,Miscellaneous,August,99332
+2022,Murder,September,885
+2022,Attempted Murder,September,1315
+2022,Kidnapping/Abduction,September,2407
+2022,Dacoity,September,102
+2022,Robbery,September,3290
+2022,Burglary,September,2241
+2022,Cattle theft,September,1053
+2022,Other theft,September,15590
+2022,Miscellaneous,September,71823
+2023,Murder,September,1004
+2023,Attempted Murder,September,1422
+2023,Kidnapping/Abduction,September,2600
+2023,Dacoity,September,137
+2023,Robbery,September,6197
+2023,Burglary,September,3074
+2023,Cattle theft,September,1564
+2023,Other theft,September,22558
+2023,Miscellaneous,September,104210
+2024,Murder,September,991
+2024,Attempted Murder,September,1497
+2024,Rape,September,377
+2024,Gang Rape,September,368
+2024,Kidnapping/Abduction,September,2316
+2024,Dacoity,September,138
+2024,Robbery,September,5854
+2024,Burglary,September,3163
+2024,Cattle theft,September,1599
+2024,Other theft,September,23286
+2024,Miscellaneous,September,97294
+2022,Murder,October,879
+2022,Attempted Murder,October,1256
+2022,Kidnapping/Abduction,October,2162
+2022,Dacoity,October,118
+2022,Robbery,October,3379
+2022,Burglary,October,1885
+2022,Cattle theft,October,1038
+2022,Other theft,October,14111
+2022,Miscellaneous,October,73294
+2023,Murder,October,887
+2023,Attempted Murder,October,1284
+2023,Kidnapping/Abduction,October,2561
+2023,Dacoity,October,167
+2023,Robbery,October,6580
+2023,Burglary,October,3053
+2023,Cattle theft,October,1798
+2023,Other theft,October,22340
+2023,Miscellaneous,October,92605
+2024,Murder,October,906
+2024,Attempted Murder,October,1442
+2024,Rape,October,464
+2024,Gang Rape,October,87
+2024,Kidnapping/Abduction,October,3142
+2024,Dacoity,October,89
+2024,Robbery,October,5803
+2024,Burglary,October,3230
+2024,Cattle theft,October,2316
+2024,Other theft,October,23357
+2024,Miscellaneous,October,95376
+2022,Murder,November,719
+2022,Attempted Murder,November,1096
+2022,Kidnapping/Abduction,November,1743
+2022,Dacoity,November,83
+2022,Robbery,November,3230
+2022,Burglary,November,1759
+2022,Cattle theft,November,905
+2022,Other theft,November,13011
+2022,Miscellaneous,November,66472
+2023,Murder,November,779
+2023,Attempted Murder,November,1239
+2023,Kidnapping/Abduction,November,2272
+2023,Dacoity,November,131
+2023,Robbery,November,5598
+2023,Burglary,November,2970
+2023,Cattle theft,November,1660
+2023,Other theft,November,19462
+2023,Miscellaneous,November,106380
+2024,Murder,November,748
+2024,Attempted Murder,November,1286
+2024,Rape,November,224
+2024,Gang Rape,November,292
+2024,Kidnapping/Abduction,November,2632
+2024,Dacoity,November,80
+2024,Robbery,November,5043
+2024,Burglary,November,3635
+2024,Cattle theft,November,2163
+2024,Other theft,November,21050
+2024,Miscellaneous,November,88227
+2022,Murder,December,780
+2022,Attempted Murder,December,1144
+2022,Kidnapping/Abduction,December,1850
+2022,Dacoity,December,97
+2022,Robbery,December,3134
+2022,Burglary,December,1970
+2022,Cattle theft,December,1010
+2022,Other theft,December,12819
+2022,Miscellaneous,December,69674
+2023,Murder,December,693
+2023,Attempted Murder,December,1161
+2023,Kidnapping/Abduction,December,2311
+2023,Dacoity,December,75
+2023,Robbery,December,5565
+2023,Burglary,December,3319
+2023,Cattle theft,December,1925
+2023,Other theft,December,23166
+2023,Miscellaneous,December,113709
+2024,Murder,December,830
+2024,Attempted Murder,December,1268
+2024,Rape,December,331
+2024,Gang Rape,December,89
+2024,Kidnapping/Abduction,December,2761
+2024,Dacoity,December,89
+2024,Robbery,December,4993
+2024,Burglary,December,3234
+2024,Cattle theft,December,1988
+2024,Other theft,December,20623
+2024,Miscellaneous,December,87272

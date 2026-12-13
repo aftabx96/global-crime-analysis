@@ -1,17 +1,19 @@
-# Big data files (GitHub does not accept files over 100 MB)
-data/new data/
-data/global_crimes_raw.csv
-data/global_crimes_clean.csv
-dashboard/dashboard_data.csv
+# Big data files (over GitHub's size limit) - see README for where to get them
+01_Raw_Data/USA_CHICAGO_RAW.csv
+01_Raw_Data/CANADA_RAW.csv
+01_Raw_Data/UK_SAMPLE_RAW.csv
+03_Cleaned_Data/USA_CLEANED.csv
+03_Cleaned_Data/CANADA_CLEANED.csv
+03_Cleaned_Data/UK_CLEANED.csv
 
-# Raw downloads: keep only the small Pakistan and Wikipedia files
-data/raw/*
-!data/raw/pakistan_pbs/
-!data/raw/pakistan_aggregate_stats.csv
-!data/raw/wikipedia_homicide_rates.csv
+# Old copies and backups
+05_Power_BI/CrimeScope.pbix
+05_Power_BI/old/
+06_Reports/teammate_original/
+07_Original_Project/
 
-# Old backups and temporary files
-old/
-.pbi/
+# Temporary files
 .ipynb_checkpoints/
 __pycache__/
+~$*
+.pbi/
